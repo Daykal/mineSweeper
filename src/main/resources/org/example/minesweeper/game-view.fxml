@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      style="-fx-background-image: url('/bg.png');
+       -fx-background-size: cover;
+       -fx-background-position: center center;
+       -fx-background-repeat: no-repeat;"
+      fx:controller="org.example.minesweeper.controller.GameController"
+      spacing="10" alignment="CENTER">
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label fx:id="statusLabel" text="Good luck!" style="-fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+    <Label fx:id="minesLeftLabel" text="Mines left: " style="fx-font-size: 20px; -fx-text-fill: white"/>
+    <GridPane fx:id="gridPane" alignment="CENTER"/>
+    <Button fx:id="tryAgainButton" text="Try again"
+            onAction="#newGame" visible="false" managed="false"/>
+</VBox>
