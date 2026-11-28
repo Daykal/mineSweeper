@@ -4,10 +4,10 @@ public class Cell {
 
     private final int colX;
     private final int rowY;
-    private boolean isBomb;
+    private boolean isMine;
     private boolean isOpen;
     private boolean isFlag;
-    private int nearBombs;
+    private int nearMines;
 
     public Cell(int colX, int rowY) {
         this.colX = colX;
@@ -22,12 +22,12 @@ public class Cell {
         return rowY;
     }
 
-    public boolean isBomb() {
-        return isBomb;
+    public boolean isMine() {
+        return isMine;
     }
 
-    public void setBomb(boolean bomb) {
-        isBomb = bomb;
+    public void setMine(boolean mine) {
+        isMine = mine;
     }
 
     public boolean isOpen() {
@@ -46,11 +46,11 @@ public class Cell {
         isFlag = flag;
     }
 
-    public int getNearBombs() {
-        return nearBombs;
+    public int getNearMines() {
+        return nearMines;
     }
 
-    public void setNearBombs(int nearBombs) {
-        this.nearBombs = nearBombs;
+    public void setNearMines(int nearMines) {
+        this.nearMines = nearMines;
     }
 }
