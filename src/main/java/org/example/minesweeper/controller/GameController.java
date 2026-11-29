@@ -35,6 +35,7 @@ public class GameController {
 
         gridPane.getChildren().clear();
         statusLabel.setText("Good luck!");
+        minesLeftLabel.setText("Mines left: ");
         tryAgainButton.setVisible(false);
         tryAgainButton.setManaged(false);
 
